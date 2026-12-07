@@ -18,6 +18,18 @@
       "to": "Paris",
       "cabin": "Business",
       "fare": 8900
+    },
+    {
+      "from": "Da Nang",
+      "to": "Sydney",
+      "cabin": "Premium Economy",
+      "fare": 3200
+    },
+    {
+      "from": "Ho Chi Minh City",
+      "to": "Los Angeles",
+      "cabin": "Economy",
+      "fare": 1450
     }
   ]
 }
