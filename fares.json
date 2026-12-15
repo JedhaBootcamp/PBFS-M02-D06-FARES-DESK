@@ -5,37 +5,43 @@
       "from": "Da Nang",
       "to": "New York",
       "cabin": "Business",
-      "fare": 16000
+      "fare": 16000,
+      "journey_time": "23 h"
     },
     {
       "from": "Ho Chi Minh City",
       "to": "San Francisco",
       "cabin": "Business",
-      "fare": 12400
+      "fare": 12400,
+      "journey_time": "18 h"
     },
     {
       "from": "Ho Chi Minh City",
       "to": "London",
       "cabin": "Business",
-      "fare": 9400
+      "fare": 9400,
+      "journey_time": "17 h"
     },
     {
       "from": "Hanoi",
       "to": "Paris",
       "cabin": "Business",
-      "fare": 9100
+      "fare": 9100,
+      "journey_time": "16 h"
     },
     {
       "from": "Da Nang",
       "to": "Sydney",
       "cabin": "Premium Economy",
-      "fare": 3200
+      "fare": 3200,
+      "journey_time": "13 h"
     },
     {
       "from": "Ho Chi Minh City",
       "to": "Los Angeles",
       "cabin": "Economy",
-      "fare": 1450
+      "fare": 1450,
+      "journey_time": "19 h"
     }
   ]
 }
