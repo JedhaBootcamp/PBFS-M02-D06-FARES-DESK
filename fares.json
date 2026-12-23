@@ -9,6 +9,12 @@
     },
     {
       "from": "Ho Chi Minh City",
+      "to": "San Francisco",
+      "cabin": "Business",
+      "fare": 12400
+    },
+    {
+      "from": "Ho Chi Minh City",
       "to": "London",
       "cabin": "Business",
       "fare": 9400
