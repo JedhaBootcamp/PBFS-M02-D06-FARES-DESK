@@ -1,23 +1,23 @@
 {
-  "currency": "VND",
+  "currency": "USD",
   "fares": [
     {
       "from": "Da Nang",
       "to": "New York",
       "cabin": "Business",
-      "fare": 406400000
+      "fare": 16000
     },
     {
       "from": "Ho Chi Minh City",
       "to": "London",
       "cabin": "Business",
-      "fare": 238760000
+      "fare": 9400
     },
     {
       "from": "Hanoi",
       "to": "Paris",
       "cabin": "Business",
-      "fare": 226060000
+      "fare": 8900
     }
   ]
 }
